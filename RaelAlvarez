@@ -1,0 +1,93 @@
+<!-- Updated version: Only Instagram & TikTok links kept; Facebook and YouTube removed for now -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rael Alvarez — Personal • Sports • Updates</title>
+  <meta name="description" content="Official personal site of Rael Alvarez — bio, socials, sports updates and contact." />
+  <style>
+    :root{ --accent:#0b74ff; --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);}    
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:#e6eef6;background:linear-gradient(180deg,#071024,#07142a);}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#6ab3ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:white;font-size:28px}
+    h1{margin:0;font-size:24px}
+    p.lead{color:var(--muted);margin-top:6px}
+    nav{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{background:var(--glass);padding:10px 12px;border-radius:10px;color:#dff;backdrop-filter: blur(6px);text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,0.02)}
+    main{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:20px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .socials{display:flex;gap:8px;flex-wrap:wrap}
+    .socials a{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;text-decoration:none;background:rgba(255,255,255,0.02);color:#eaf3ff;font-weight:600;font-size:14px}
+    footer{margin-top:22px;color:var(--muted);text-align:center;padding:22px 0}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">RA</div>
+      <div>
+        <h1>Rael Alvarez</h1>
+        <p class="lead">Personal profile • Sports updates • Connect with me</p>
+        <nav>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#sports">Sports</a>
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn" href="#socials">Socials</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="card about" id="about">
+        <h2>About Me</h2>
+        <p>Hello — I'm <strong>Rael Alvarez</strong>. Welcome to my personal site. I share updates about my life, sports interests, and highlights.</p>
+      </section>
+
+      <aside class="card" id="socials">
+        <h2>Social & Contact</h2>
+        <div class="socials">
+          <a href="https://www.instagram.com/arey_mo/" target="_blank">Instagram</a>
+          <a href="https://www.tiktok.com/@johnjohn_324" target="_blank">TikTok</a>
+        </div>
+        <p style="color:#9aa4b2;font-size:14px">Primary: <a href="mailto:hello@raelalvarez.example">hello@raelalvarez.example</a></p>
+      </aside>
+
+      <section class="card sports" id="sports">
+        <h2>Sports updates</h2>
+        <article><strong>Falcons vs Eagles — Match Recap</strong></article>
+        <article><strong>Local league update</strong></article>
+      </section>
+
+      <section class="card contact" id="contact">
+        <h2>Contact Me</h2>
+        <form onsubmit="handleForm(event)">
+          <label for="name">Name</label>
+          <input id="name" type="text" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" required></textarea>
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      Built with ♥ • Rael Alvarez
+    </footer>
+  </div>
+
+  <script>
+    function handleForm(e){
+      e.preventDefault();
+      const n=document.getElementById('name').value;
+      const m=document.getElementById('message').value;
+      const em=document.getElementById('email').value;
+      window.location.href=`mailto:hello@raelalvarez.example?subject=Message from ${encodeURIComponent(n)}&body=${encodeURIComponent(m)}%0A%0Afrom:${encodeURIComponent(em)}`;
+    }
+  </script>
+</body>
+</html>
